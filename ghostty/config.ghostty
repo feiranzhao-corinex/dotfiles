@@ -12,6 +12,14 @@ window-padding-x = 6
 window-padding-y = 4
 
 # Transparency
-background-opacity = 0.85
+background-opacity = 0.90
 background-opacity-cells = false
 background-blur = 20
+
+clipboard-paste-protection = true
+clipboard-paste-bracketed-safe = true
+
+keybind = copy=copy_to_clipboard:plain
+keybind = ctrl+shift+c=copy_to_clipboard:plain
+keybind = ctrl+insert=copy_to_clipboard:plain
+copy-on-select = false
